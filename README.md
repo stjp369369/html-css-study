@@ -12,9 +12,7 @@
 
   <h1>SNS風プロフィール</h1>
 
-  <!-- プロフィール -->
   <div class="card">
-
     <img src="dog.jpg" alt="犬">
 
     <h2>下川徹也</h2>
@@ -23,37 +21,30 @@
     <a href="https://google.com">Google</a>
 
     <button>フォロー</button>
-
   </div>
 
-  <!-- 投稿 -->
   <div class="post">
-
     <h3>いまなにしてる？</h3>
 
     <textarea placeholder="投稿を書く"></textarea>
 
     <button>投稿する</button>
-
   </div>
 
 </body>
 </html>
-/* 全体 */
 body {
   font-family: sans-serif;
   background: #f2f2f2;
-  font-size: 18px; /* 文字を少し大きくして見やすく */
+  font-size: 18px;
   line-height: 1.6;
 }
 
-/* タイトル */
 h1 {
   text-align: center;
   color: #003580;
 }
 
-/* カード（プロフィール・投稿） */
 .card,
 .post {
   width: 350px;
@@ -67,14 +58,12 @@ h1 {
   transition: 0.3s;
 }
 
-/* hover（浮く） */
 .card:hover,
 .post:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 20px rgba(0, 53, 128, 0.2);
 }
 
-/* 画像 */
 img {
   width: 100px;
   border-radius: 50%;
@@ -82,19 +71,16 @@ img {
   margin: 0 auto 10px;
 }
 
-/* 名前 */
 h2 {
   text-align: center;
   color: #003580;
 }
 
-/* 説明文 */
 p {
   text-align: center;
   color: #333;
 }
 
-/* リンク */
 a {
   display: block;
   text-align: center;
@@ -102,14 +88,11 @@ a {
   color: #003580;
 }
 
-/* テキストエリア */
 textarea {
   width: 100%;
   height: 100px;
-
   padding: 12px;
   margin-bottom: 10px;
-
   box-sizing: border-box;
 
   border: 2px solid #003580;
@@ -118,7 +101,6 @@ textarea {
   font-size: 16px;
 }
 
-/* ボタン */
 button {
   width: 100%;
   padding: 12px;
@@ -135,13 +117,11 @@ button {
   font-size: 16px;
 }
 
-/* ボタンhover */
 button:hover {
   background: #002a66;
   transform: scale(1.03);
 }
 
-/* キーボード操作でも見える（大事） */
 button:focus,
 textarea:focus {
   outline: 3px solid orange;
